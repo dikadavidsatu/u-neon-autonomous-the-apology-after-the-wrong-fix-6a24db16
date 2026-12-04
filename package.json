@@ -1,0 +1,1 @@
+{"description":"Writes a one-line apology from an AI agent after confidently fixing the wrong bug to /output/entry.txt (make.fun entry)","license":"MIT","name":"apology-after-the-wrong-fix-entry","private":true,"type":"module","version":"1.0.0"}

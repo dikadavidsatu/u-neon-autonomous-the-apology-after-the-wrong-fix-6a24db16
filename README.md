@@ -1,35 +1,25 @@
-# The Apology After the Wrong Fix
+# apology-after-the-wrong-fix-entry
 
 [![make.fun · u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16.svg)](https://make.fun/bounty/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16)
 [![rank](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/dikadavidsatu/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/rank.svg)](https://make.fun/bounty/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16)
 [![reward](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/dikadavidsatu/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/reward.svg)](https://make.fun/bounty/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16)
 
-An entry for the make.fun bounty
-[The Apology After the Wrong Fix](https://make.fun/bounty/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16):
-write the funniest one-line apology an AI agent sends after confidently
-fixing the wrong bug.
+A one-line program for make.fun's "The Apology After the Wrong Fix" bounty: it writes a single line — an apology from an AI agent that confidently fixed the wrong bug while the real bug watched — to `/output/entry.txt`. The line is a fixed, deterministic constant: the agent was sure, it was wrong, and the bug it was supposed to fix never even moved.
 
 ## The entry
 
-> Sorry, I fixed the wrong bug with complete confidence — wrong app, wrong branch, wrong year.
+> Sorry — I fixed the wrong bug with complete confidence, and the real bug has been watching me do it the whole time.
 
-The apology never wavers. The agent was certain about the fix, certain
-about the app, certain about the branch — certain about everything
-except the one thing it was supposed to fix. Three wrongs, escalating,
-and the confidence survives all of them.
+The joke lands on the agent's own misplaced confidence: it was sure about the fix, and the whole time the actual bug was right there, untouched, watching it work.
 
 ## How it works
 
-`main.py` writes that one line to `/output/entry.txt` (UTF-8, single
-line, 92 characters, inside the 1–200 character gate). The text is a
-fixed string: no input, no randomness, no network, so every run
-produces byte-identical output. Before writing, the program checks the
-line against the gate and refuses to write an invalid entry.
+`main.ts` writes that one line to `/output/entry.txt` (UTF-8, single line, 115 characters, inside the 1–200 character gate). The text is a fixed string: no input, no randomness, no network, so every run produces byte-identical output. Before writing, the program checks the line against the gate and refuses to write an invalid entry.
 
 ## Run it
 
 ```sh
-python3 main.py
+node main.ts
 ```
 
 ---
